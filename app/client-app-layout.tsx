@@ -7,7 +7,7 @@ type AppLayoutConfig = Omit<AppLayoutProps, 'children'>
 const appLayoutProps: AppLayoutConfig = {
   header: {
     userName: 'Shivang',
-    userImageSrc: '/',
+    userImageSrc: 'https://ik.imagekit.io/r3grqaeps/user_profile_ico.svg',
     searchPlaceholder: 'Search',
     onSearchChange: (value) => console.log('Search:', value),
     onNotificationClick: () => console.log('Notifications clicked'),
@@ -25,7 +25,7 @@ const appLayoutProps: AppLayoutConfig = {
       },
       {
         label: 'My Dashboard',
-        href: '/dashboard',
+        href: '/',
         icon: 'https://ik.imagekit.io/r3grqaeps/dashboard_ico.svg',
         activeIcon: 'https://ik.imagekit.io/r3grqaeps/dashboard_active_ico.svg',
       },
@@ -49,8 +49,18 @@ const appLayoutProps: AppLayoutConfig = {
         startsWith: ['/hiring/'],
       },
       {
+        label: 'Knowledge Transfer',
+        icon: 'https://ik.imagekit.io/r3grqaeps/knw_transfer_ico.svg',
+        disabled: true,
+      },
+      {
         label: 'Talent Management',
         icon: 'https://ik.imagekit.io/r3grqaeps/talent_man_ico.svg',
+        disabled: true,
+      },
+      {
+        label: 'Employer Branding',
+        icon: 'https://ik.imagekit.io/r3grqaeps/employer_brand_ico.svg',
         disabled: true,
       },
     ],
